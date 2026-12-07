@@ -1,0 +1,13 @@
+# Example bindings for Cloudflare Pages Functions.
+# Create the D1 database and R2 bucket in Cloudflare first, then replace IDs/names.
+name = "souraz-website"
+compatibility_date = "2026-12-07"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "souraz-rfqs"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "souraz-rfq-files"
